@@ -34,9 +34,7 @@
     "description": "Senior business systems analyst in Sydney who also builds and ships Android apps.",
     "address": { "@type": "PostalAddress", "addressLocality": "Sydney", "addressCountry": "AU" },
     "sameAs": [
-      "https://www.linkedin.com/in/andrewalvaran/",
-      "https://github.com/dddruwu",
-      "https://www.threads.com/@dddruwu"
+      "https://www.linkedin.com/in/andrewalvaran/"
     ]
   }
   </script>
@@ -46,7 +44,8 @@
   <!-- Top bar -->
   <div class="topbar">
     <div class="container">
-      <span class="site">dddruwu.com</span>
+      <!-- Logo: the three d's from "dddruwu" -->
+      <span class="site"><svg class="mark" viewBox="2 6 88 50" aria-hidden="true"><rect x="21.5" y="16" width="9.5" height="37" rx="4.75" fill="#ff5a4f"/><circle cx="18" cy="40" r="13" fill="#ff5a4f"/><circle cx="17.5" cy="40" r="6.2" fill="#ffffff"/><circle cx="19.5" cy="39.4" r="3" fill="#111318"/><rect x="49.5" y="8" width="9.5" height="45" rx="4.75" fill="#111318"/><circle cx="46" cy="40" r="13" fill="#111318"/><circle cx="45.5" cy="40" r="6.2" fill="#ffffff"/><circle cx="47.5" cy="39.4" r="3" fill="#111318"/><rect x="77.5" y="16" width="9.5" height="37" rx="4.75" fill="#ff5a4f"/><circle cx="74" cy="40" r="13" fill="#ff5a4f"/><circle cx="73.5" cy="40" r="6.2" fill="#ffffff"/><circle cx="75.5" cy="39.4" r="3" fill="#111318"/></svg>dddruwu.com</span>
       <nav aria-label="Main">
         <a href="#projects">Projects</a>
         <a href="#experience">Experience</a>
@@ -71,15 +70,16 @@
         <!-- Project 01: Iron Commissar. To add a project, copy one whole <article> block. -->
         <article class="card card--red">
           <div class="card-head">
-            <img src="/assets/img/ic-icon.png" width="120" height="120" alt="">
+            <img src="/assets/img/ic-icon.png" width="120" height="120" alt="Iron Commissar app icon">
             <h3>Iron Commissar</h3>
             <span class="pill">Live</span>
           </div>
           <div class="stage">
             <img src="/assets/img/ic-home.webp" width="460" height="1022" alt="Iron Commissar home screen showing weekly tonnage, sessions and today's workout">
           </div>
-          <p class="blurb">Hardstyle kettlebell training for Android.</p>
-          <p class="meta">Google Play · 10,000+ downloads · 4.25★</p>
+          <p class="blurb">A hardstyle kettlebell training app for Android, live on Google Play.</p>
+          <p class="built">Built solo with Claude Code, React Native and Expo. I wrote the requirements and design documents first, then handled the build, testing, release and user feedback myself.</p>
+          <p class="meta">10,000+ downloads · 4.25★ on Google Play</p>
           <div class="actions">
             <a class="btn btn--primary" href="/iron-commissar/">Open project →</a>
             <a class="btn" href="https://play.google.com/store/apps/details?id=com.andrew.ironcommissar">Google Play ↗</a>
@@ -89,15 +89,16 @@
         <!-- Project 02: LEANR -->
         <article class="card card--lime">
           <div class="card-head">
-            <img src="/assets/img/leanr-icon.png" width="120" height="120" alt="">
+            <img src="/assets/img/leanr-icon.png" width="120" height="120" alt="LEANR app icon">
             <h3>LEANR</h3>
             <span class="pill">Live</span>
           </div>
           <div class="stage">
             <img src="/assets/img/leanr-today.webp" width="460" height="1022" alt="LEANR Today screen showing a daily weight entry and trend weight">
           </div>
-          <p class="blurb">Body composition tracker for Android.</p>
-          <p class="meta">Google Play · Released November 2026</p>
+          <p class="blurb">A body composition tracker for Android, live on Google Play.</p>
+          <p class="built">Daily weight entry, trend weight, and an AI feature that estimates body fat percentage from a photo, using the OpenAI API. Built solo with Claude Code, React Native and Expo.</p>
+          <p class="meta">Released November 2026</p>
           <div class="actions">
             <a class="btn btn--primary" href="/leanr/">Open project →</a>
             <a class="btn" href="https://play.google.com/store/apps/details?id=com.leanr.app">Google Play ↗</a>
@@ -148,13 +149,18 @@
       </ol>
     </section>
 
+    <section id="how" class="container how">
+      <div class="section-head"><span class="label">03</span><h2>How I build</h2></div>
+      <p>I write the requirements first, the same way I would for any system at work. Then I build with Claude Code, reviewing every change. I test on real devices and handle each release myself. After launch, I keep improving the apps from user feedback and reviews.</p>
+    </section>
+
     <section id="about" class="container about">
-      <div class="section-head"><span class="label">03</span><h2>About</h2></div>
+      <div class="section-head"><span class="label">04</span><h2>About</h2></div>
       <div class="about-grid">
         <div class="about-text">
           <h3>Hi, I'm Andrew.</h3>
           <p>I'm a senior business systems analyst in Sydney with over 10 years across transport, logistics, retail, media and utilities. I've led system go-lives, set up EDI and integrations with partners, and supported SAP and the operational systems businesses run on every day.</p>
-          <p>I also design, build and ship Android apps on my own. I write the requirements first, then build with AI coding tools (Claude Code, React Native and Expo), review every change and test on real devices.</p>
+          <p>I also design, build and ship Android apps on my own. I build the tools I need myself, and I keep them simple, honest about data and easy to delete.</p>
           <p>Iron Commissar came from my kettlebell training. It went from idea to Google Play in three months and has passed 10,000 downloads with a 4.25-star rating. LEANR came from tracking my own body composition and is now live too.</p>
           <p>Away from work I'm a husband and a dad. I train with kettlebells most days, and I do some casual gaming on my Nintendo Switch 2 and my phone.</p>
           <p>I'm open to roles, freelance work and collaborations, so feel free to get in touch.</p>
@@ -165,8 +171,7 @@
           <div><dt>Builds</dt><dd>Business systems · Android apps</dd></div>
           <div><dt>Projects</dt><dd>2 · both live</dd></div>
           <div><dt>Open to</dt><dd>Roles · freelance · collaborations</dd></div>
-          <!-- Social links: add another <a> line (with <br> after the previous one) to extend this list. -->
-          <div><dt>Elsewhere</dt><dd><a href="https://github.com/dddruwu">GitHub ↗</a><br><a href="https://www.linkedin.com/in/andrewalvaran/">LinkedIn ↗</a><br><a href="https://www.threads.com/@dddruwu">Threads ↗</a></dd></div>
+          <div><dt>Elsewhere</dt><dd><a href="https://www.linkedin.com/in/andrewalvaran/">LinkedIn ↗</a></dd></div>
           <div><dt>Contact</dt><dd><a href="mailto:drewalvaran@gmail.com">Email me ↗</a></dd></div>
         </dl>
       </div>
@@ -176,18 +181,19 @@
   <footer>
     <div class="container">
       <p>&copy; 2026 Andrew Alvaran · dddruwu</p>
-      <div class="footer-links">
-        <ul>
-          <li>Iron Commissar:</li>
-          <li><a href="/iron-commissar/privacy.html">Privacy</a></li>
-          <li><a href="/iron-commissar/delete-account.html">Delete account</a></li>
-        </ul>
-        <ul>
-          <li>LEANR:</li>
-          <li><a href="/leanr/privacy.html">Privacy</a></li>
-          <li><a href="/leanr/terms.html">Terms</a></li>
-        </ul>
-      </div>
+      <!-- Legal links, one row per app: the app name, then its links -->
+      <nav class="footer-links" aria-label="Legal">
+        <div class="legal">
+          <span class="legal-app">Iron Commissar</span>
+          <a href="/iron-commissar/privacy.html">Privacy</a>
+          <a href="/iron-commissar/delete-account.html">Delete account</a>
+        </div>
+        <div class="legal">
+          <span class="legal-app">LEANR</span>
+          <a href="/leanr/privacy.html">Privacy</a>
+          <a href="/leanr/terms.html">Terms</a>
+        </div>
+      </nav>
     </div>
   </footer>
 
