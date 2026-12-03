@@ -61,7 +61,7 @@ a:focus-visible { outline: 2px solid var(--link); outline-offset: 3px; border-ra
 .topbar { border-bottom: 1px solid var(--line); }
 .topbar .container { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 24px; }
 .topbar .site { display: inline-flex; align-items: center; gap: 10px; font: 500 13px/1.4 var(--mono); padding: 10px 0; }
-.topbar .mark { width: 44px; height: 25px; flex: none; }
+.topbar .mark { width: 26px; height: 26px; flex: none; }
 .topbar nav { display: flex; flex-wrap: wrap; gap: 0 22px; }
 .topbar nav a { font: 500 13px/1.4 var(--mono); text-decoration: none; padding: 14px 0; }
 .topbar nav a:hover { text-decoration: underline; }
