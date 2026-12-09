@@ -137,6 +137,10 @@ main { flex: 1; }
 /* ---- How I build ---- */
 .how { padding-bottom: 48px; }
 .how p { margin: 0; max-width: 68ch; font-size: 18px; }
+.steps { list-style: none; margin: 24px 0; padding: 0; border-top: 1px solid var(--line); }
+.steps li { display: grid; grid-template-columns: 220px 1fr; gap: 4px 20px; padding: 12px 0; border-bottom: 1px solid var(--line); }
+.steps .step-name { font: 500 13px/1.9 var(--mono); }
+.steps .step-text { max-width: 68ch; }
 
 /* ---- About ---- */
 .about { padding-bottom: 56px; }
@@ -175,6 +179,7 @@ footer .legal-app { font-weight: 600; }
   .stage img { width: 180px; }
   .exp-grid { grid-template-columns: 1fr; }
   .timeline li { grid-template-columns: 1fr; }
+  .steps li { grid-template-columns: 1fr; }
   .about-grid { grid-template-columns: 1fr; gap: 28px; }
   .about-text { padding-right: 0; border-right: 0; }
   footer .footer-links { align-items: flex-start; }

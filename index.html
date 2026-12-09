@@ -151,7 +151,16 @@
 
     <section id="how" class="container how">
       <div class="section-head"><span class="label">03</span><h2>How I build</h2></div>
-      <p>I write the requirements first, the same way I would for any system at work. Then I build with Claude Code, reviewing every change. I test on real devices and handle each release myself. After launch, I keep improving the apps from user feedback and reviews.</p>
+      <p>I build my apps with an AI coding agent, Claude Code, inside a set of guardrails I designed. I decide what to build and I check the result. In between, the agent works on its own and only hands work back once it is tested, reviewed and ready to install.</p>
+      <!-- The build loop, in plain words -->
+      <ol class="steps">
+        <li><span class="step-name">01 · Plan</span><span class="step-text">I write the requirements and the project rules, the same way I would for a system at work. The agent reads those rules at the start of every session.</span></li>
+        <li><span class="step-name">02 · Build, test first</span><span class="step-text">The agent writes a test before the code. An automatic check stops it from finishing while any test is failing, and it can't switch that check off.</span></li>
+        <li><span class="step-name">03 · Second review</span><span class="step-text">A separate reviewer agent, one that didn't write the code, checks each change against the rules. The builder fixes what it finds before anything comes back to me.</span></li>
+        <li><span class="step-name">04 · Release</span><span class="step-text">Every task ends in a numbered build with plain-English release notes. Anything that reaches users, like publishing an update, stays a human step.</span></li>
+        <li><span class="step-name">05 · Real-device check</span><span class="step-text">I test each build by hand on my phone, and my feedback starts the next round. Every decision the agent made on its own is logged, so I can review it.</span></li>
+      </ol>
+      <p>It's the discipline I use as a business analyst: clear requirements, checks that can't be skipped, and sign-off before anything goes live.</p>
     </section>
 
     <section id="about" class="container about">
