@@ -19,7 +19,7 @@
 
   <div class="kicker">Orikoma</div>
   <h1>Privacy<br>Policy</h1>
-  <p class="updated">Last updated: 9 December 2026</p>
+  <p class="updated">Last updated: 10 December 2026</p>
 
   <section class="card card--hero">
     <h2>The short version</h2>
@@ -32,7 +32,18 @@
   <section class="card">
     <h2>Works offline</h2>
     <p>Orikoma does not use the internet. It does not ask Android for internet access at all, so it
-    cannot send anything anywhere, even by accident.</p>
+    cannot send anything anywhere, even by accident. It asks for neither <code>INTERNET</code> nor
+    <code>ACCESS_NETWORK_STATE</code>, including for the optional tip below.</p>
+  </section>
+
+  <section class="card">
+    <h2>Optional tips</h2>
+    <p>Support the developer offers an optional one-time tip. Tips are processed entirely by Google
+    Play, under <a href="https://policies.google.com/privacy">Google's privacy policy</a>. Orikoma
+    receives no payment details and no personal information: no name, email address, card or billing
+    address. It only keeps a single setting on your device that says you are a supporter, which shows a
+    small heart badge. Nothing about your tip is sent to the developer. A tip unlocks nothing; every
+    feature stays free either way.</p>
   </section>
 
   <section class="card">
@@ -55,6 +66,9 @@
       <li><strong>Use biometric hardware</strong> (<code>USE_BIOMETRIC</code>): only for the optional app
       lock, which shows your phone's own fingerprint or face prompt. Orikoma never sees or stores your
       fingerprint or face; Android only tells it whether the unlock succeeded.</li>
+      <li><strong>Google Play billing</strong> (<code>com.android.vending.BILLING</code>): only for the
+      optional tip, so Orikoma can open Google Play's own purchase screen through the Play Store app on
+      your phone.</li>
     </ul>
     <p>Orikoma does not ask for storage permission: the folder picker gives it access only to the
     folders you choose, and you can take that back at any time in Android's settings.</p>
