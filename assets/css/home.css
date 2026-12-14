@@ -24,6 +24,7 @@
   --link: #0f62fe;     /* links and keyboard focus ring */
   --red: #c81e1e;      /* Iron Commissar accent */
   --lime: #c6ff00;     /* LEANR accent */
+  --orange: #e0532f;   /* Orikoma accent (the folded corner of its icon) */
   --sans: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   --mono: "IBM Plex Mono", ui-monospace, Consolas, "Courier New", monospace;
 }
@@ -91,6 +92,7 @@ main { flex: 1; }
 }
 .card--red { --accent: var(--red); }
 .card--lime { --accent: var(--lime); }
+.card--orange { --accent: var(--orange); }
 
 .card-head { display: flex; align-items: center; gap: 14px; margin-bottom: 16px; }
 .card-head img { width: 52px; height: 52px; border-radius: 12px; border: 1px solid var(--line); flex: none; }
