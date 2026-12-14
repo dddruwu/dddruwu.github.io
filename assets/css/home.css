@@ -98,13 +98,13 @@ main { flex: 1; }
 .card-head img { width: 52px; height: 52px; border-radius: 12px; border: 1px solid var(--line); flex: none; }
 .card-head h3 { margin: 0; font-size: 24px; font-weight: 700; letter-spacing: -0.02em; line-height: 1.15; flex: 1; min-width: 0; }
 
-/* Status pill: dark pill so both the red and the lime dot stay readable on white */
+/* Status pill: dark pill with a dot that shows the status (green = live, amber = coming soon), not the app colour */
 .pill {
   display: inline-flex; align-items: center; gap: 7px; flex: none; padding: 5px 10px; border-radius: 999px;
   background: var(--ink); color: #fff; font: 500 11px/1.3 var(--mono); text-transform: uppercase; letter-spacing: 0.08em;
 }
-.pill::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--accent); }
-.card--red .pill::before { background: #ff5a4f; }
+.pill::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: #34d058; }
+.pill--soon::before { background: #ffb020; }
 
 /* Soft grey "well" showing the top part of the phone screenshot */
 .stage {
