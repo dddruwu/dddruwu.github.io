@@ -22,7 +22,7 @@
     <header class="page-head">
     <p class="eyebrow">Iron Commissar</p>
     <h1>Privacy Policy</h1>
-    <p class="updated">Last updated: 17 November 2026</p>
+    <p class="updated">Last updated: 17 December 2026</p>
     </header>
     <p>This Privacy Policy explains how Iron Commissar ("the App", "we", "us") collects, uses, and shares information when you use the App.</p>
     <p>Iron Commissar is a hardstyle kettlebell training app for Android. The App is developed and maintained by an individual developer ("the Developer") based in Australia.</p>
@@ -45,7 +45,9 @@
     <p><strong>Advertising Data.</strong> The App displays advertisements provided by Google AdMob, including banner and full-screen interstitial ads. AdMob may collect and process data such as your advertising ID (AdID), device information, and general usage data to serve and measure ads. Where required by law (including for users in the European Economic Area, the UK, and Switzerland), we request your consent before personalized ads are shown, via Google's User Messaging Platform (UMP). The App shows a Google consent form first, and whether ads are personalized depends on the consent you give. Google may receive your advertising ID (subject to your consent choice and your Android ad settings), your IP address and device information to serve ads. The Google ads library also declares Android's ad services permissions (ad ID, attribution and topics). Google may use them for ads, subject to your consent choice and Android's ad settings.</p>
     <p>For more information on how Google uses this data, see <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy &amp; Terms</a> and <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">how Google uses information from sites or apps that use our services</a>.</p>
     <p><strong>Purchase Information.</strong> If you make a purchase (such as removing ads), purchase status is processed by RevenueCat and linked to your account identifier. For users without an account, purchases are linked to a random identifier generated on your device, not an account identifier. If you use the App as a guest, your purchase record held by our purchases provider (RevenueCat) is identified only by a random ID. It is not deleted by the App. We do not directly receive or store your payment card details — these are handled by Google Play's billing system.</p>
-    <p><strong>Information We Do Not Collect.</strong> The App has no analytics or crash-reporting SDK of its own. The third-party services listed in this policy are Google Sign-In, Supabase, Google AdMob (Google Mobile Ads), RevenueCat, Google Play Billing, Google Play In-App Review (opens the Play rating prompt) and Google's Firebase messaging component. Of these, the Google components (Google Sign-In, Google AdMob, Google Play Billing, Google Play In-App Review and the Firebase messaging component) may store technical, diagnostic or advertising-state data on your device, such as the ads library's cookies, as described by Google. We do not collect your precise location, contacts, photos, or other device data beyond what is described in this policy.</p>
+    <p><strong>Crash Reports.</strong> From version 1.4.44, when the App crashes or hits an error, it sends a crash report to our crash-reporting provider, Sentry, so we can find and fix the problem. A report contains the error and where in the App it happened, the App version, your Android version, your phone model, and a random number that identifies the installation of the App, not you. For crashes in some parts of the App, it also contains your phone's language and timezone settings, and its memory and battery state at the time. Crash reports do not contain your name, email address, account identifier or workout data, and email addresses and identifiers are removed from error messages before they are sent. Sentry is set not to store IP addresses. Crash reports are kept for 30 days and are stored in the United States. Crash reporting cannot be switched off in the App.</p>
+    <p><strong>Anonymous Usage Data.</strong> From version 1.4.44, the App sends a small number of anonymous usage events to our analytics provider, PostHog, so we can see which features are used and where people get stuck. The events are: the App was opened, the first-run setup was finished, a routine was created, a workout was started, a workout was finished, a program was started, and a purchase was completed. An event can include the workout format (for example standard or circuit), whether it was part of a program, whether it was your first workout, its length in minutes, the name of the built-in program, and the product purchased. Each event also carries the App version, your Android version, your screen size and a random number that identifies the installation of the App, not you. Usage events do not contain your name, email address, account identifier, exercises, weights, reps or notes. We do not build a profile of you and do not look up your location, and PostHog is set to discard IP addresses. Usage data is kept for one year and is stored in the United States. You can turn this off at any time in Settings &gt; Privacy &gt; Share Anonymous Usage Data. While it is off, the App does not contact PostHog at all.</p>
+    <p><strong>Information We Do Not Collect.</strong> The third-party services listed in this policy are Google Sign-In, Supabase, Google AdMob (Google Mobile Ads), RevenueCat, Google Play Billing, Google Play In-App Review (opens the Play rating prompt), Google's Firebase messaging component and, from version 1.4.44, Sentry (crash reports) and PostHog (anonymous usage data). Versions before 1.4.44 have no analytics or crash-reporting SDK. Of these services, the Google components (Google Sign-In, Google AdMob, Google Play Billing, Google Play In-App Review and the Firebase messaging component) may store technical, diagnostic or advertising-state data on your device, such as the ads library's cookies, as described by Google. We do not collect your precise location, contacts, photos, or other device data beyond what is described in this policy.</p>
     <h2><span class="num">2</span>How We Use Information</h2>
     <p>We use the information described above to:</p>
     <ul>
@@ -53,6 +55,8 @@
     <li>Sync your data across your devices when signed in</li>
     <li>Display and measure advertisements</li>
     <li>Process purchases, such as removing ads</li>
+    <li>Find and fix crashes and errors</li>
+    <li>Understand, in anonymous form, which features are used</li>
     <li>Maintain and improve the App</li>
     </ul>
     <p>We do not sell your personal information.</p>
@@ -90,6 +94,16 @@
     <td>Opens the Play rating prompt</td>
     <td><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a></td>
     </tr>
+    <tr>
+    <td>Sentry</td>
+    <td>Crash and error reports</td>
+    <td><a href="https://sentry.io/privacy/" target="_blank" rel="noopener">Sentry Privacy Policy</a></td>
+    </tr>
+    <tr>
+    <td>PostHog</td>
+    <td>Anonymous usage data</td>
+    <td><a href="https://posthog.com/privacy" target="_blank" rel="noopener">PostHog Privacy Policy</a></td>
+    </tr>
     </table>
     <p>The App includes Google's Firebase messaging component. We do not use push notifications. This component automatically creates a technical installation identifier on your device.</p>
     <h2><span class="num">4</span>Data Retention and Deletion</h2>
@@ -107,6 +121,7 @@
     <p>From version 1.4.34, whenever the app is opened or returned to, it checks that the account still exists (at most about every five minutes). If the account was deleted, it signs out and shows a message that the account no longer exists. Workouts already saved on that phone stay there. In earlier versions, your other devices are signed out when the app next refreshes its sign-in. This usually happens while the app is open, just before the sign-in's lifetime ends, or at the next launch if the app was closed. The lifetime is set by our authentication provider. Data already saved on them stays there until you erase it on that device or uninstall the app.</p>
     <h3>What stays on your phone</h3>
     <p>After you delete your account, these stay on your phone until you uninstall the app or clear its storage: the technical installation identifier created by the Firebase component, the app's ad and review pacing counters, your Google consent choice and Google's own technical event store. Other components from Google and our service providers also keep technical data on your phone, such as the ads library's own cookies and web storage, ad state, RevenueCat's local cache (which holds a new random identifier after deletion that is not linked to you), and Firebase and background-task data. These also stay until you uninstall the app or clear its storage.</p>
+    <p>From version 1.4.44, three more things stay on your phone until you uninstall the app or clear its storage: the random installation number used for crash reports, the random installation number used for anonymous usage data, and your choice for the Share Anonymous Usage Data setting. Crash reports and usage events already sent are not linked to your account, so deleting your account does not remove them. They are deleted automatically at the end of the periods given in section 1.</p>
     <h3>Android backup</h3>
     <p>From version 1.4.34, Android's cloud backup and device-to-device transfer are turned off for the app, so Android no longer copies the app's data into Google backups or moves it to a new phone. In earlier versions, only some technical preference files of the app and its SDKs could be included in Android backups. Your workouts and settings were never part of any backup.</p>
     <h3>Older versions</h3>
@@ -120,6 +135,7 @@
     <p>Uninstalling the App removes locally stored data from your device but does not delete data already synced to our cloud database. If you have uninstalled the App, follow Option 2 on the deletion page linked above to request deletion.</p>
     <h2><span class="num">5</span>Your Rights (EEA, UK, and Switzerland Users)</h2>
     <p>If you are located in the European Economic Area, the United Kingdom, or Switzerland, you have rights under the GDPR and equivalent regulations, including the right to access, correct, delete, or export your personal data, and to withdraw consent for personalized advertising at any time via the App's "Manage consent" option in Settings.</p>
+    <p>You can object to anonymous usage data at any time by turning off Settings &gt; Privacy &gt; Share Anonymous Usage Data. Because crash reports and usage events are not linked to your name, email address or account, we cannot look up the reports that came from your phone. If you want them removed, contact us and we will tell you how to find the installation number so we can delete what matches it.</p>
     <p>To exercise these rights, contact us at the email address below.</p>
     <h2><span class="num">6</span>Children's Privacy</h2>
     <p>The App is rated for general audiences but is not directed at children under 13 (or the relevant age of digital consent in your jurisdiction). We do not knowingly collect personal information from children. If you believe a child has provided us with personal information, please contact us so we can delete it.</p>
