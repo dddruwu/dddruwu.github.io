@@ -1,0 +1,99 @@
+/* App pages (/iron-commissar/ and /leanr/). Same look as the home page. Policy pages use policy.css. */
+@font-face{font-family:Archivo;src:url(/assets/fonts/archivo-latin-wdth-normal.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
+:root{color-scheme:light;--sky:#ebe8e1;--ink:#111318;--steel:#18181b;--red:#e6202c;--lime:#c6ff3d}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--ink);color:var(--ink);font:17px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3,p,ul{margin:0;padding:0}ul{list-style:none}
+a{color:inherit}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px;border-radius:4px}
+.wrap{max-width:1240px;margin:auto;padding-inline:max(5vw,20px)}
+.skip{position:absolute;left:-999px;z-index:20;background:#fff;color:var(--ink);padding:12px 16px}.skip:focus{left:12px;top:12px}
+
+/* Top bar */
+.bar{position:absolute;inset:0 0 auto;z-index:10;display:flex;justify-content:space-between;align-items:center;padding:14px max(2.5vw,16px)}
+.logo img{width:52px;height:52px;border-radius:12px;box-shadow:0 2px 14px #0003;transition:transform .15s}
+.logo:hover img{transform:rotate(-4deg)}
+.bar nav{display:flex;background:#fff;border-radius:12px;padding:4px;font-size:15px;font-weight:600;box-shadow:0 2px 14px #0002}
+.bar nav a{padding:10px 14px;text-decoration:none;border-radius:9px;color:var(--ink)}
+.bar nav a:hover{background:#efede8}
+.bar nav .on{background:var(--ink);color:#fff}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:12px 24px;border-radius:10px;background:var(--ink);color:#fff;font-weight:700;text-decoration:none;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.ph{background:#000;border:7px solid #000;border-radius:30px;overflow:hidden;box-shadow:0 0 0 1.5px #4a4d57,0 24px 50px #0006}
+.ph img{width:100%;border-radius:23px}
+
+/* Hero */
+.hero{padding-block:clamp(110px,11vw,150px) clamp(56px,7vw,100px)}
+.hero .wrap{display:grid;grid-template-columns:1.15fr 1fr;gap:5vw;align-items:center}
+.app-id{display:flex;align-items:center;gap:12px;font-weight:700;font-size:15px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:22px}
+.app-id img{width:44px;height:44px;border-radius:11px}
+h1{line-height:.86;font-weight:900;text-wrap:balance}
+.lede{font-size:clamp(19px,1.9vw,25px);line-height:1.38;max-width:27em;margin-block:26px 30px;text-wrap:pretty}
+.phones{display:grid;grid-template-columns:1fr 1fr;gap:clamp(12px,2vw,28px);align-items:start;position:relative}
+.phones .ph:last-child{margin-top:15%}
+
+/* What the app does */
+.feat{padding-block:clamp(56px,7vw,110px)}
+h2{font-size:clamp(34px,4.6vw,64px);line-height:1;font-weight:800;letter-spacing:-.03em;text-wrap:balance}
+.features{display:grid;grid-template-columns:repeat(6,1fr);gap:16px;margin-top:clamp(28px,3.5vw,48px);counter-reset:f}
+.features li{grid-column:span 2;counter-increment:f;border-radius:18px;padding:26px 24px 28px;display:flex;flex-direction:column;gap:8px}
+.features li:nth-child(n+4){grid-column:span 3}
+.features li::before{content:"0" counter(f);font-weight:900;font-stretch:62%;font-size:44px;line-height:1}
+.features strong{font-size:21px;line-height:1.2;font-weight:800;letter-spacing:-.01em}
+
+/* Text sections */
+.info{background:var(--sky);padding-block:clamp(56px,7vw,100px)}
+.info .wrap{display:grid;gap:clamp(40px,5vw,64px)}
+.row{display:grid;grid-template-columns:1fr 1.5fr;gap:20px 5vw;align-items:start}
+.row h2{font-size:clamp(28px,3.2vw,44px)}
+.row p{max-width:38em;font-size:18px}.row p+p{margin-top:14px}
+.links{display:flex;flex-wrap:wrap;gap:12px}
+.links a{display:inline-flex;align-items:center;min-height:50px;padding:10px 20px;border-radius:10px;background:#fff;font-weight:700;text-decoration:none;box-shadow:0 1px 0 #0001}
+.links a:hover{background:var(--ink);color:#fff}
+.links a::after{content:"→";margin-left:10px}
+
+footer{background:var(--ink);color:#c3c7d0;padding-block:36px 44px;font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:6px 28px;align-items:center}
+footer ul{display:flex;flex-wrap:wrap;gap:0 22px}footer a{display:inline-block;padding:10px 0}
+footer p{margin-left:auto}
+
+/* Iron Commissar: steel and red */
+.theme-red .hero{background:var(--steel);color:#fff}
+.theme-red h1{font-stretch:62%;text-transform:uppercase;font-size:clamp(64px,7.6vw,116px)}
+.theme-red .hero .wrap>div:first-child{position:relative;z-index:2}
+.theme-red .btn{background:var(--red)}
+.theme-red .lede{color:#e3e3e8}
+.theme-red .bell{position:absolute;width:40%;left:-21%;top:40%;z-index:0;filter:drop-shadow(0 20px 30px #000a)}
+.theme-red .phones .ph{position:relative;z-index:1}
+.theme-red .feat{background:var(--ink);color:#fff}
+.theme-red .features li{background:var(--steel);border:1px solid #2e2e35;color:#d5d5da}
+.theme-red .features li::before{color:var(--red)}.theme-red .features strong{color:#fff}
+
+/* LEANR: white and lime */
+.theme-lime .hero{background:#fff}
+.theme-lime h1{font-stretch:125%;font-size:clamp(62px,10.5vw,168px);letter-spacing:-.05em;margin-left:-.05em;line-height:.8}
+.theme-lime .lede{font-weight:600}
+.theme-lime .btn{box-shadow:6px 6px 0 var(--lime)}
+.theme-lime .ph{border-color:#111318;box-shadow:0 0 0 1.5px #111318,10px 10px 0 var(--lime)}
+.theme-lime .feat{background:var(--ink);color:#fff}
+.theme-lime .features li{background:#fff;color:#3a3d46}
+.theme-lime .features li:nth-child(1),.theme-lime .features li:nth-child(5){background:var(--lime);color:#1d2408}
+.theme-lime .features strong,.theme-lime .features li::before{color:var(--ink)}
+
+@media(max-width:860px){
+  .hero .wrap{grid-template-columns:1fr;gap:44px}
+  .phones{max-width:440px}
+  .theme-red .bell{display:none}
+  .features{grid-template-columns:1fr 1fr}.features li,.features li:nth-child(n+4){grid-column:auto}.features li:last-child{grid-column:1/-1}
+  .row{grid-template-columns:1fr}
+  footer p{margin-left:0;width:100%}
+}
+@media(max-width:560px){
+  .features{grid-template-columns:1fr}
+  .bar nav{font-size:14px}.bar nav a{padding:10px 11px}.logo img{width:46px;height:46px}
+  .links{flex-direction:column}.links a{justify-content:space-between}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}

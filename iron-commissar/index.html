@@ -6,64 +6,81 @@
   <title>Iron Commissar | Hardstyle kettlebell training app for Android</title>
   <meta name="description" content="Iron Commissar is a hardstyle kettlebell training app for Android: build routines, run EMOM and AMRAP timers, and track tonnage and personal records.">
   <link rel="canonical" href="https://dddruwu.com/iron-commissar/">
+  <meta name="theme-color" content="#18181b">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/assets/img/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
 
-  <!-- Project page stylesheet. Fonts are hosted on this site, so nothing loads from third parties. -->
-  <link rel="stylesheet" href="/assets/css/project.css">
+  <!-- App page stylesheet. Fonts are hosted on this site, so nothing loads from third parties. -->
+  <link rel="stylesheet" href="/assets/css/app.css">
 </head>
 <body class="theme-red">
+<a class="skip" href="#main">Skip to content</a>
 
-  <!-- Top bar: back link to the portfolio home -->
-  <div class="site-header"><div class="wrap"><a href="/">&larr; Andrew Alvaran</a></div></div>
+<!-- Top bar: logo goes home, plus links to the other pages -->
+<header class="bar">
+  <a class="logo" href="/" aria-label="Andrew Alvaran, home"><img src="/assets/img/logo-aa.svg" width="52" height="52" alt=""></a>
+  <nav aria-label="Main">
+    <a href="/">Home</a><a href="/#apps">All apps</a><a href="/leanr/">LEANR</a>
+  </nav>
+</header>
 
-  <main class="wrap">
+<main id="main">
 
-    <!-- Hero: app name and description on the left, phone screenshot on the right -->
-    <div class="hero">
+  <!-- Hero: app name and description on the left, phone screenshots on the right -->
+  <div class="hero">
+    <div class="wrap">
       <div>
-        <div class="app-id"><img src="/assets/img/ic-icon.png" width="120" height="120" alt="Iron Commissar app icon"><h1>Iron Commissar</h1></div>
+        <p class="app-id"><img src="/assets/img/ic-icon.png" width="120" height="120" alt="">Android app</p>
+        <h1>Iron Commissar</h1>
         <p class="lede">A hardstyle kettlebell training app for Android. Plan your sessions, run them on the clock, and see every rep add up.</p>
-        <a class="button" href="https://play.google.com/store/apps/details?id=com.andrew.ironcommissar">Get it on Google Play</a>
+        <a class="btn" href="https://play.google.com/store/apps/details?id=com.andrew.ironcommissar">Get it on Google Play</a>
       </div>
-
-      <!-- Phone screenshot of the app -->
-      <div class="stage">
-        <img src="/assets/img/ic-home.webp" width="460" height="1022" alt="Iron Commissar home screen showing weekly tonnage, sessions and today's workout">
+      <div class="phones">
+        <img class="bell" src="/assets/img/home/ic-emblem.webp" width="900" height="1105" alt="">
+        <div class="ph"><img src="/assets/img/home/ic-home.webp" width="640" height="1425" alt="Iron Commissar home screen: 7,464 kg lifted this week, two of three planned sessions done, and Heavy Swing Day up next"></div>
+        <div class="ph"><img src="/assets/img/home/ic-timer.webp" width="640" height="1425" alt="Iron Commissar live session: a large countdown clock on round 4 of 10 of kettlebell swings"></div>
       </div>
     </div>
+  </div>
 
-    <section>
+  <section class="feat">
+    <div class="wrap">
       <h2>What the app does</h2>
-      <!-- TODO: these bullets come from your old index.html. Check each one matches the real app.
-           The repo contains no app source code, so they could not be verified. -->
       <ul class="features">
         <li><strong>Build your own routines</strong><span>Set up exercises, bell weights, sets and reps the way you actually train.</span></li>
         <li><strong>Train on the clock</strong><span>Run EMOM, AMRAP, timed and interval work with large on-screen timers and rest countdowns.</span></li>
-        <li><strong>Track tonnage and records</strong><span>Every session totals the weight you moved, and personal records are picked up automatically.</span></li>
+        <li><strong>Track tonnage and records</strong><span>Every session totals the weight you lifted, and personal records are picked up automatically.</span></li>
         <li><strong>Look back at your history</strong><span>A calendar shows every session you&#39;ve logged, with details you can review and edit.</span></li>
         <li><strong>Start with free programs</strong><span>Built-in beginner programs give you a structured starting point without building anything.</span></li>
-        <!-- Sixth bullet from the old page, removed to stay within 3 to 5 bullets. Restore if you like:
-        <li><strong>Share your work</strong><span>Turn a finished session into a share card with your numbers and any new records.</span></li>
-        -->
       </ul>
-    </section>
+    </div>
+  </section>
 
-    <section class="prose">
-      <h2>Sign in with Google</h2>
-      <p>Iron Commissar uses Google Sign-In, handled through Supabase Authentication, only to create and identify your account. The app receives your name, email address and profile photo from your Google account for that purpose, so your training history can be backed up and synced across devices. You can also use the app without signing in. Iron Commissar does not sell your data.</p>
-    </section>
+  <div class="info">
+    <div class="wrap">
+      <section class="row">
+        <h2>Sign in with Google</h2>
+        <div>
+          <p>Iron Commissar uses Google Sign-In, handled through Supabase Authentication, only to create and identify your account. The app receives your name, email address and profile photo from your Google account for that purpose, so your training history can be backed up and synced across devices. You can also use the app without signing in. Iron Commissar does not sell your data.</p>
+        </div>
+      </section>
+      <section class="row">
+        <h2>Your data</h2>
+        <div>
+          <ul class="links">
+          <li><a href="https://dddruwu.com/iron-commissar/privacy.html">Read the Privacy Policy</a></li>
+          <li><a href="/iron-commissar/delete-account.html">Delete your account</a></li>
+          <li><a href="mailto:dddruwu@gmail.com">Support: dddruwu@gmail.com</a></li>
+          </ul>
+        </div>
+      </section>
+    </div>
+  </div>
 
-    <section class="prose">
-      <h2>Your data</h2>
-      <ul class="links">
-        <li><a href="https://dddruwu.com/iron-commissar/privacy.html">Read the Privacy Policy</a></li>
-        <li><a href="/iron-commissar/delete-account.html">Delete your account</a></li>
-        <li><a href="mailto:dddruwu@gmail.com">Support: dddruwu@gmail.com</a></li>
-      </ul>
-    </section>
+</main>
 
-  </main>
-
-  <footer>
+<footer>
     <div class="wrap">
       <ul>
         <li><a href="/">Home</a></li>

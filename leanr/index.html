@@ -6,32 +6,45 @@
   <title>LEANR | Body fat and weight tracker for Android</title>
   <meta name="description" content="LEANR is a body fat and weight tracker for Android: calipers, tape, BMI and AI photos combined into one honest number, with the range to go with it.">
   <link rel="canonical" href="https://dddruwu.com/leanr/">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/assets/img/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
 
-  <!-- Project page stylesheet. Fonts are hosted on this site, so nothing loads from third parties. -->
-  <link rel="stylesheet" href="/assets/css/project.css">
+  <!-- App page stylesheet. Fonts are hosted on this site, so nothing loads from third parties. -->
+  <link rel="stylesheet" href="/assets/css/app.css">
 </head>
 <body class="theme-lime">
+<a class="skip" href="#main">Skip to content</a>
 
-  <!-- Top bar: back link to the portfolio home -->
-  <div class="site-header"><div class="wrap"><a href="/">&larr; Andrew Alvaran</a></div></div>
+<!-- Top bar: logo goes home, plus links to the other pages -->
+<header class="bar">
+  <a class="logo" href="/" aria-label="Andrew Alvaran, home"><img src="/assets/img/logo-aa.svg" width="52" height="52" alt=""></a>
+  <nav aria-label="Main">
+    <a href="/">Home</a><a href="/#apps">All apps</a><a href="/iron-commissar/">Iron Commissar</a>
+  </nav>
+</header>
 
-  <main class="wrap">
+<main id="main">
 
-    <!-- Hero: app name and description on the left, phone screenshot on the right -->
-    <div class="hero">
+  <!-- Hero: app name and description on the left, phone screenshots on the right -->
+  <div class="hero">
+    <div class="wrap">
       <div>
-        <div class="app-id"><img src="/assets/img/leanr-icon.png" width="120" height="120" alt="LEANR app icon"><h1>LEANR</h1></div>
+        <p class="app-id"><img src="/assets/img/leanr-icon.png" width="120" height="120" alt="">Android app</p>
+        <h1>LEANR</h1>
         <p class="lede">A body fat and weight tracker for Android. LEANR turns whatever you measure into one body fat number, with the range to go with it.</p>
-        <a class="button" href="https://play.google.com/store/apps/details?id=com.leanr.app">Get it on Google Play</a>
+        <a class="btn" href="https://play.google.com/store/apps/details?id=com.leanr.app">Get it on Google Play</a>
       </div>
-
-      <!-- Phone screenshot of the app -->
-      <div class="stage">
-        <img src="/assets/img/leanr-today.webp" width="460" height="1022" alt="LEANR Today screen showing a daily weight entry and trend weight">
+      <div class="phones">
+        <div class="ph"><img src="/assets/img/home/leanr-today.webp" width="640" height="1024" alt="LEANR Today screen showing a daily weight entry and trend weight"></div>
+        <div class="ph"><img src="/assets/img/home/leanr-trends.webp" width="640" height="1024" alt="LEANR Trends screen with a 30-day weight chart and weekly averages"></div>
       </div>
     </div>
+  </div>
 
-    <section>
+  <section class="feat">
+    <div class="wrap">
       <h2>What the app does</h2>
       <ul class="features">
         <li><strong>Four ways to measure, one result</strong><span>Calipers, tape, BMI and AI photos. Use one method or all four, and LEANR combines them into a single number.</span></li>
@@ -40,26 +53,34 @@
         <li><strong>Built for the habit</strong><span>A daily weigh-in reminder, a home-screen widget, and backdating for entries you missed.</span></li>
         <li><strong>LEANR Pro</strong><span>A weekly coach&#39;s read, deeper charts, CSV export and no ads, with a 7-day free trial on the yearly plan.</span></li>
       </ul>
-    </section>
+    </div>
+  </section>
 
-    <section class="prose">
-      <h2>Your data stays on your phone</h2>
-      <p>There is no account and no login. Your weights, measurements and photos live on your device. Two AI features, the AI photo estimate and the weekly read, send some of your data to our server and on to OpenAI for a few seconds, and only when you use them. It is then discarded. The Privacy Policy has the full details.</p>
-      <p>LEANR is a fitness tracker, not a medical tool. Estimates can be wrong and are not medical advice.</p>
-    </section>
+  <div class="info">
+    <div class="wrap">
+      <section class="row">
+        <h2>Your data stays on your phone</h2>
+        <div>
+          <p>There is no account and no login. Your weights, measurements and photos live on your device. Two AI features, the AI photo estimate and the weekly read, send some of your data to our server and on to OpenAI for a few seconds, and only when you use them. It is then discarded. The Privacy Policy has the full details.</p>
+          <p>LEANR is a fitness tracker, not a medical tool. Estimates can be wrong and are not medical advice.</p>
+        </div>
+      </section>
+      <section class="row">
+        <h2>Policies and support</h2>
+        <div>
+          <ul class="links">
+          <li><a href="/leanr/privacy.html">Read the Privacy Policy</a></li>
+          <li><a href="/leanr/terms.html">Read the Terms of Use</a></li>
+          <li><a href="mailto:dddruwu@gmail.com">Support: dddruwu@gmail.com</a></li>
+          </ul>
+        </div>
+      </section>
+    </div>
+  </div>
 
-    <section class="prose">
-      <h2>Policies and support</h2>
-      <ul class="links">
-        <li><a href="/leanr/privacy.html">Read the Privacy Policy</a></li>
-        <li><a href="/leanr/terms.html">Read the Terms of Use</a></li>
-        <li><a href="mailto:dddruwu@gmail.com">Support: dddruwu@gmail.com</a></li>
-      </ul>
-    </section>
+</main>
 
-  </main>
-
-  <footer>
+<footer>
     <div class="wrap">
       <ul>
         <li><a href="/">Home</a></li>
