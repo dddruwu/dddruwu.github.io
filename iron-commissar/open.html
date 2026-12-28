@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Open in Iron Commissar</title>
+  <meta name="description" content="Someone shared a kettlebell program or routine with you from Iron Commissar. Open it in the app.">
+  <meta name="robots" content="noindex">
+  <meta name="referrer" content="no-referrer">
+  <link rel="canonical" href="https://dddruwu.com/iron-commissar/open.html">
+
+  <!-- Shared stylesheet used by every page -->
+  <link rel="stylesheet" href="/assets/css/policy.css">
+
+  <!-- Only this page has buttons, so their look lives here -->
+  <style>
+    .actions { display: grid; gap: 12px; margin: 24px 0 28px; }
+    .btn { display: block; padding: 16px 20px; border: 2px solid var(--ink); border-radius: 4px; font: 600 17px/1.3 var(--sans); text-align: center; text-decoration: none; color: var(--ink); background: var(--card); cursor: pointer; }
+    .btn.primary { background: var(--ink); color: #ffffff; }
+    .btn:focus-visible { outline: 2px solid var(--link); outline-offset: 3px; }
+    .code { display: inline-block; margin: 4px 0 12px; padding: 10px 14px; border: 1px solid var(--line); border-radius: 4px; background: var(--well); font: 500 22px/1.2 var(--mono); letter-spacing: 0.12em; user-select: all; }
+    .copied { margin-left: 10px; font-size: 14px; color: var(--muted); }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body>
+
+  <!-- Top bar: links back to the portfolio home -->
+  <div class="site-header"><div class="wrap narrow"><a href="/">dddruwu</a></div></div>
+
+  <main class="wrap narrow prose">
+
+    <header class="page-head">
+      <p class="eyebrow">Iron Commissar</p>
+      <h1 id="title">Open in Iron Commissar</h1>
+      <p class="updated" id="lead">Someone shared a kettlebell program or routine with you.</p>
+    </header>
+
+    <div class="actions">
+      <a class="btn primary" id="open" href="#" hidden>Open in Iron Commissar</a>
+      <a class="btn" id="play" href="https://play.google.com/store/apps/details?id=com.andrew.ironcommissar">Get the app on Google Play</a>
+    </div>
+
+    <!-- Shown for a program that has a short code -->
+    <section id="by-code" hidden>
+      <h2>If the button does nothing</h2>
+      <p>Open Iron Commissar, go to Programs, choose "Got a program from someone?" and type this code:</p>
+      <p><span class="code" id="code"></span></p>
+      <p><button class="btn" id="copy" type="button">Copy the code</button><span class="copied" id="copied" role="status"></span></p>
+    </section>
+
+    <!-- Shown for a routine, or a program sent whole -->
+    <section id="by-paste" hidden>
+      <h2>If the button does nothing</h2>
+      <p id="paste-how"></p>
+    </section>
+
+    <!-- Shown when the link carried nothing this page can read -->
+    <section id="nothing" hidden>
+      <h2>This link is incomplete</h2>
+      <p>Part of the link is missing. Ask the sender to share it again, or copy the whole message they sent and paste it in the app.</p>
+    </section>
+
+    <h2>New to Iron Commissar?</h2>
+    <p>Iron Commissar is a kettlebell training app for Android. Install it from Google Play, then come back and tap the link again.</p>
+    <p>Nothing about what was shared with you is stored by this page.</p>
+
+    <noscript><p>This page needs JavaScript to open the app. Without it, copy the whole message you were sent and paste it in the app.</p></noscript>
+  </main>
+
+  <footer>
+    <div class="wrap narrow">
+      <ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="/iron-commissar/">Iron Commissar</a></li>
+        <li><a href="/iron-commissar/privacy.html">Privacy Policy</a></li>
+        <li><a href="/iron-commissar/delete-account.html">Delete Account</a></li>
+      </ul>
+      <p>&copy; 2026 dddruwu &middot; com.andrew.ironcommissar</p>
+    </div>
+  </footer>
+
+  <script>
+    // Reads what the link carries and points the big button at the app.
+    //   ?c=CODE   a program waiting in the cloud (10 letters and digits)
+    //   #p=TEXT   a whole program          #r=TEXT   a routine
+    // The part after "#" never leaves this browser. Nothing is sent anywhere.
+    (function () {
+      var PACKAGE = 'com.andrew.ironcommissar';
+      var PLAY = 'https://play.google.com/store/apps/details?id=' + PACKAGE;
+      var CODE = /^[A-HJ-NP-Z2-9]{10}$/;
+      // Exactly what the app's own encoder can produce, and nothing else.
+      var SAFE = /^[A-Za-z0-9%._~!*'()-]+$/;
+      var MAX = 100000;
+
+      function pick(source, key) {
+        var m = new RegExp('(?:^|[?#&])' + key + '=([^&#]*)').exec(source);
+        return m ? m[1] : '';
+      }
+      function show(id) { document.getElementById(id).hidden = false; }
+
+      var code = pick(location.search, 'c').toUpperCase();
+      var program = pick(location.hash, 'p');
+      var routine = pick(location.hash, 'r');
+
+      var path = '';
+      if (CODE.test(code)) path = 'programs/get?c=' + code;
+      else if (program && program.length <= MAX && SAFE.test(program)) path = 'programs/get?p=' + program;
+      else if (routine && routine.length <= MAX && SAFE.test(routine)) path = 'import?r=' + routine;
+
+      if (!path) { show('nothing'); return; }
+
+      var isRoutine = path.indexOf('import?') === 0;
+      document.getElementById('title').textContent = isRoutine ? 'A routine for you' : 'A program for you';
+      document.getElementById('lead').textContent = isRoutine
+        ? 'Someone shared a kettlebell routine with you from Iron Commissar.'
+        : 'Someone shared a kettlebell program with you from Iron Commissar.';
+
+      // On Android an intent link opens the app, or Google Play when it is not installed.
+      var android = /Android/i.test(navigator.userAgent);
+      var open = document.getElementById('open');
+      open.href = android
+        ? 'intent://' + path + '#Intent;scheme=ironcommissar;package=' + PACKAGE + ';S.browser_fallback_url=' + encodeURIComponent(PLAY) + ';end'
+        : 'ironcommissar://' + path;
+      show('open');
+
+      if (path.indexOf('programs/get?c=') === 0) {
+        document.getElementById('code').textContent = code;
+        show('by-code');
+        document.getElementById('copy').addEventListener('click', function () {
+          var done = function (ok) { document.getElementById('copied').textContent = ok ? 'Copied' : 'Press and hold the code to copy it'; };
+          if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(code).then(function () { done(true); }, function () { done(false); });
+          else done(false);
+        });
+      } else {
+        document.getElementById('paste-how').textContent = isRoutine
+          ? 'Copy the whole message you were sent. Open Iron Commissar, go to Train, choose Import a routine and paste it.'
+          : 'Copy the whole message you were sent. Open Iron Commissar, go to Programs, choose "Got a program from someone?" and paste it.';
+        show('by-paste');
+      }
+    })();
+  </script>
+</body>
+</html>

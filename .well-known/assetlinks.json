@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.andrew.ironcommissar",
+      "sha256_cert_fingerprints": [
+        "26:F8:6E:BD:FA:FA:DB:27:35:95:DF:4F:15:31:B4:24:53:4C:A6:0D:8C:68:FC:83:2E:E7:C2:2D:AA:1E:F2:D4"
+      ]
+    }
+  }
+]
