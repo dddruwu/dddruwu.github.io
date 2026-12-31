@@ -19,7 +19,7 @@
 
   <div class="kicker">Orikoma</div>
   <h1>Privacy<br>Policy</h1>
-  <p class="updated">Last updated: 10 December 2026</p>
+  <p class="updated">Last updated: 31 December 2026</p>
 
   <section class="card card--hero">
     <h2>The short version</h2>
@@ -62,7 +62,12 @@
     <h2>Permissions</h2>
     <ul>
       <li><strong>Run at startup</strong> (<code>RECEIVE_BOOT_COMPLETED</code>): only so that automatic
-      backups, if you turn them on, keep their schedule after your phone restarts.</li>
+      backups, if you turn them on, and the reading reminder, if you turn it on, keep their schedule after
+      your phone restarts.</li>
+      <li><strong>Show notifications</strong> (<code>POST_NOTIFICATIONS</code>): only for the optional
+      reading reminder, which is off until you turn it on. Android asks you at that moment, and you can say
+      no. The reminder is worked out on your phone from when you last read; nothing is sent anywhere. With
+      the app lock or incognito on, it doesn't name your book.</li>
       <li><strong>Use biometric hardware</strong> (<code>USE_BIOMETRIC</code>): only for the optional app
       lock, which shows your phone's own fingerprint or face prompt. Orikoma never sees or stores your
       fingerprint or face; Android only tells it whether the unlock succeeded.</li>
@@ -72,6 +77,15 @@
     </ul>
     <p>Orikoma does not ask for storage permission: the folder picker gives it access only to the
     folders you choose, and you can take that back at any time in Android's settings.</p>
+  </section>
+
+  <section class="card">
+    <h2>Feedback by email</h2>
+    <p>Send feedback opens your own email app with an email to the developer. It has the version of
+    Orikoma, your Android version and your phone's model already written in, where you can see and delete
+    them, and nothing about your library. Orikoma sends nothing itself: the email only goes if you send it.
+    The developer then has your email address and what you wrote, and uses them only to answer you and
+    improve Orikoma.</p>
   </section>
 
   <section class="card">
