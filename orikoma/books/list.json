@@ -104,19 +104,6 @@
    "url": "https://dddruwu.com/orikoma/books/the-wonderful-wizard-of-oz.epub",
    "bytes": 170587,
    "sha256": "cc87f60f6773aa5d1b61c0cd2353b3eabf7497cbf063abd450e276f3637879dd"
-  },
-  {
-   "id": "japanese-fairy-tales",
-   "title": "Japanese Fairy Tales",
-   "creator": "Yei Theodora Ozaki",
-   "others": "Mostly retold from the Japanese of Sazanami Iwaya. From the edition of 1908. Cover drawn for Orikoma.",
-   "licence": "Public domain",
-   "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
-   "sourceUrl": "https://www.gutenberg.org/ebooks/4018",
-   "changes": "A new EPUB made from the text at Project Gutenberg. The words are unchanged. The pictures are not included.",
-   "url": "https://dddruwu.com/orikoma/books/japanese-fairy-tales.epub",
-   "bytes": 239004,
-   "sha256": "9cc4b4eaa582b6cc26d78808c049d61a91322412a872443e9d0c979fe1a24b28"
   }
  ]
 }
