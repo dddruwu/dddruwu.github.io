@@ -1,0 +1,122 @@
+{
+ "version": 1,
+ "books": [
+  {
+   "id": "green-comet",
+   "title": "Green Comet",
+   "creator": "Jim Bowering",
+   "others": "Book one of the Green Comet trilogy. Cover from a photograph by NASA (public domain).",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "sourceUrl": "https://greencomet.org/downloads/",
+   "changes": "The file is unchanged.",
+   "url": "https://dddruwu.com/orikoma/books/green-comet.epub",
+   "bytes": 430774,
+   "sha256": "45c452982f577aca5a85b4184ec21d3f4b25ff32a29221d8fdc58e29ce76f5d6"
+  },
+  {
+   "id": "parasite-puppeteers",
+   "title": "Parasite Puppeteers",
+   "creator": "Jim Bowering",
+   "others": "Book two of the Green Comet trilogy. Cover from a photograph by NASA (public domain).",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "sourceUrl": "https://greencomet.org/downloads/",
+   "changes": "The file is unchanged.",
+   "url": "https://dddruwu.com/orikoma/books/parasite-puppeteers.epub",
+   "bytes": 382921,
+   "sha256": "1d4e5f7dd92030ca25377cb3798f0dd9674db6499511cd160c0c178beec1e8f4"
+  },
+  {
+   "id": "the-francesians",
+   "title": "The Francesians",
+   "creator": "Jim Bowering",
+   "others": "Book three of the Green Comet trilogy. Cover from a photograph by NASA (public domain).",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "sourceUrl": "https://greencomet.org/downloads/",
+   "changes": "The file is unchanged.",
+   "url": "https://dddruwu.com/orikoma/books/the-francesians.epub",
+   "bytes": 375379,
+   "sha256": "7a591f2af717b8303a8f93ef3825f919edc83aba2dd9117ac3220a6e32189a2a"
+  },
+  {
+   "id": "the-time-machine",
+   "title": "The Time Machine",
+   "creator": "H. G. Wells",
+   "others": "First published in 1895. Cover drawn for Orikoma.",
+   "licence": "Public domain",
+   "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+   "sourceUrl": "https://www.gutenberg.org/ebooks/35",
+   "changes": "A new EPUB made from the text at Project Gutenberg. The words are unchanged.",
+   "url": "https://dddruwu.com/orikoma/books/the-time-machine.epub",
+   "bytes": 159675,
+   "sha256": "ceea745f27cee94266ebd2ba98fec5407ac92652686db008914937965e10498c"
+  },
+  {
+   "id": "the-war-of-the-worlds",
+   "title": "The War of the Worlds",
+   "creator": "H. G. Wells",
+   "others": "First published in a magazine in 1897. Cover drawn for Orikoma. Some words and ideas about people belong to its time.",
+   "licence": "Public domain",
+   "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+   "sourceUrl": "https://www.gutenberg.org/ebooks/36",
+   "changes": "A new EPUB made from the text at Project Gutenberg. The words are unchanged.",
+   "url": "https://dddruwu.com/orikoma/books/the-war-of-the-worlds.epub",
+   "bytes": 227479,
+   "sha256": "a83fd781aaf6ead9346ef830fbdb6a9a037ebfd0e5397a1ea53a79781adeef8b"
+  },
+  {
+   "id": "the-adventures-of-sherlock-holmes",
+   "title": "The Adventures of Sherlock Holmes",
+   "creator": "Arthur Conan Doyle",
+   "others": "First published in 1892. Cover drawn for Orikoma. Some words and ideas about people belong to its time.",
+   "licence": "Public domain",
+   "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+   "sourceUrl": "https://www.gutenberg.org/ebooks/1661",
+   "changes": "A new EPUB made from the text at Project Gutenberg. The words are unchanged.",
+   "url": "https://dddruwu.com/orikoma/books/the-adventures-of-sherlock-holmes.epub",
+   "bytes": 312985,
+   "sha256": "4b2d722310ee3db42bcb71817d488558f4cb43396e36170434e0938b407645c4"
+  },
+  {
+   "id": "dracula",
+   "title": "Dracula",
+   "creator": "Bram Stoker",
+   "others": "First published in 1897. Cover drawn for Orikoma. Some words and ideas about people belong to its time.",
+   "licence": "Public domain",
+   "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+   "sourceUrl": "https://www.gutenberg.org/ebooks/345",
+   "changes": "A new EPUB made from the text at Project Gutenberg. The words are unchanged. Old adverts are left out.",
+   "url": "https://dddruwu.com/orikoma/books/dracula.epub",
+   "bytes": 416646,
+   "sha256": "0b1d28fe3c538547a259ef3033edad44455a2e62b9e69ae7c825fd6f377004e7"
+  },
+  {
+   "id": "the-wonderful-wizard-of-oz",
+   "title": "The Wonderful Wizard of Oz",
+   "creator": "L. Frank Baum",
+   "others": "First published in 1900. Cover drawn for Orikoma.",
+   "licence": "Public domain",
+   "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+   "sourceUrl": "https://www.gutenberg.org/ebooks/55",
+   "changes": "A new EPUB made from the text at Project Gutenberg. The words are unchanged. The first edition’s pictures are not included.",
+   "url": "https://dddruwu.com/orikoma/books/the-wonderful-wizard-of-oz.epub",
+   "bytes": 170587,
+   "sha256": "cc87f60f6773aa5d1b61c0cd2353b3eabf7497cbf063abd450e276f3637879dd"
+  },
+  {
+   "id": "japanese-fairy-tales",
+   "title": "Japanese Fairy Tales",
+   "creator": "Yei Theodora Ozaki",
+   "others": "Mostly retold from the Japanese of Sazanami Iwaya. From the edition of 1908. Cover drawn for Orikoma.",
+   "licence": "Public domain",
+   "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+   "sourceUrl": "https://www.gutenberg.org/ebooks/4018",
+   "changes": "A new EPUB made from the text at Project Gutenberg. The words are unchanged. The pictures are not included.",
+   "url": "https://dddruwu.com/orikoma/books/japanese-fairy-tales.epub",
+   "bytes": 239004,
+   "sha256": "9cc4b4eaa582b6cc26d78808c049d61a91322412a872443e9d0c979fe1a24b28"
+  }
+ ]
+}
